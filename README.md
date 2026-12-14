@@ -6,7 +6,7 @@ Les autres parties du projet ont été réalisées par mes camarades.
 
 ## Présentation
 
-Les mesures de qualité de l'air sont transmises en MQTT, stockées dans une base de données MySQL, exposées par une API Flask et visualisées sous forme de graphiques avec Grafana. L'ensemble des services est déployé avec Docker Compose.
+Les mesures de qualité de l'air sont transmises en MQTT, stockées dans une base de données MariaDB, exposées par une API Flask et visualisées sous forme de graphiques avec Grafana. L'ensemble des services est déployé avec Docker Compose.
 
 ## Technologies
 
